@@ -1,0 +1,16 @@
+C:\Users\melyssa.esoliveira\source\repos\aula 09\Click\bin\Debug\net8.0-windows\Click.exe
+C:\Users\melyssa.esoliveira\source\repos\aula 09\Click\bin\Debug\net8.0-windows\Click.deps.json
+C:\Users\melyssa.esoliveira\source\repos\aula 09\Click\bin\Debug\net8.0-windows\Click.runtimeconfig.json
+C:\Users\melyssa.esoliveira\source\repos\aula 09\Click\bin\Debug\net8.0-windows\Click.dll
+C:\Users\melyssa.esoliveira\source\repos\aula 09\Click\bin\Debug\net8.0-windows\Click.pdb
+C:\Users\melyssa.esoliveira\source\repos\aula 09\Click\obj\Debug\net8.0-windows\Click.btn1.resources
+C:\Users\melyssa.esoliveira\source\repos\aula 09\Click\obj\Debug\net8.0-windows\Click.csproj.GenerateResource.cache
+C:\Users\melyssa.esoliveira\source\repos\aula 09\Click\obj\Debug\net8.0-windows\Click.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\melyssa.esoliveira\source\repos\aula 09\Click\obj\Debug\net8.0-windows\Click.AssemblyInfoInputs.cache
+C:\Users\melyssa.esoliveira\source\repos\aula 09\Click\obj\Debug\net8.0-windows\Click.AssemblyInfo.cs
+C:\Users\melyssa.esoliveira\source\repos\aula 09\Click\obj\Debug\net8.0-windows\Click.csproj.CoreCompileInputs.cache
+C:\Users\melyssa.esoliveira\source\repos\aula 09\Click\obj\Debug\net8.0-windows\Click.dll
+C:\Users\melyssa.esoliveira\source\repos\aula 09\Click\obj\Debug\net8.0-windows\refint\Click.dll
+C:\Users\melyssa.esoliveira\source\repos\aula 09\Click\obj\Debug\net8.0-windows\Click.pdb
+C:\Users\melyssa.esoliveira\source\repos\aula 09\Click\obj\Debug\net8.0-windows\Click.genruntimeconfig.cache
+C:\Users\melyssa.esoliveira\source\repos\aula 09\Click\obj\Debug\net8.0-windows\ref\Click.dll

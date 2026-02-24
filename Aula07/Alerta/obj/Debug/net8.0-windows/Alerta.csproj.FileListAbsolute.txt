@@ -1,0 +1,16 @@
+C:\Users\melyssa.esoliveira\source\repos\Aula07\Alerta\bin\Debug\net8.0-windows\Alerta.exe
+C:\Users\melyssa.esoliveira\source\repos\Aula07\Alerta\bin\Debug\net8.0-windows\Alerta.deps.json
+C:\Users\melyssa.esoliveira\source\repos\Aula07\Alerta\bin\Debug\net8.0-windows\Alerta.runtimeconfig.json
+C:\Users\melyssa.esoliveira\source\repos\Aula07\Alerta\bin\Debug\net8.0-windows\Alerta.dll
+C:\Users\melyssa.esoliveira\source\repos\Aula07\Alerta\bin\Debug\net8.0-windows\Alerta.pdb
+C:\Users\melyssa.esoliveira\source\repos\Aula07\Alerta\obj\Debug\net8.0-windows\Alerta.Form1.resources
+C:\Users\melyssa.esoliveira\source\repos\Aula07\Alerta\obj\Debug\net8.0-windows\Alerta.csproj.GenerateResource.cache
+C:\Users\melyssa.esoliveira\source\repos\Aula07\Alerta\obj\Debug\net8.0-windows\Alerta.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\melyssa.esoliveira\source\repos\Aula07\Alerta\obj\Debug\net8.0-windows\Alerta.AssemblyInfoInputs.cache
+C:\Users\melyssa.esoliveira\source\repos\Aula07\Alerta\obj\Debug\net8.0-windows\Alerta.AssemblyInfo.cs
+C:\Users\melyssa.esoliveira\source\repos\Aula07\Alerta\obj\Debug\net8.0-windows\Alerta.csproj.CoreCompileInputs.cache
+C:\Users\melyssa.esoliveira\source\repos\Aula07\Alerta\obj\Debug\net8.0-windows\Alerta.dll
+C:\Users\melyssa.esoliveira\source\repos\Aula07\Alerta\obj\Debug\net8.0-windows\refint\Alerta.dll
+C:\Users\melyssa.esoliveira\source\repos\Aula07\Alerta\obj\Debug\net8.0-windows\Alerta.pdb
+C:\Users\melyssa.esoliveira\source\repos\Aula07\Alerta\obj\Debug\net8.0-windows\Alerta.genruntimeconfig.cache
+C:\Users\melyssa.esoliveira\source\repos\Aula07\Alerta\obj\Debug\net8.0-windows\ref\Alerta.dll

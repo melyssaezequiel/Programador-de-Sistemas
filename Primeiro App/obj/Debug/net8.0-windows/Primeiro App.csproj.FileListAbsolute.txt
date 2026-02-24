@@ -1,0 +1,17 @@
+C:\Users\melyssa.esoliveira\source\repos\Primeiro App\bin\Debug\net8.0-windows\Primeiro App.exe
+C:\Users\melyssa.esoliveira\source\repos\Primeiro App\bin\Debug\net8.0-windows\Primeiro App.deps.json
+C:\Users\melyssa.esoliveira\source\repos\Primeiro App\bin\Debug\net8.0-windows\Primeiro App.runtimeconfig.json
+C:\Users\melyssa.esoliveira\source\repos\Primeiro App\bin\Debug\net8.0-windows\Primeiro App.dll
+C:\Users\melyssa.esoliveira\source\repos\Primeiro App\bin\Debug\net8.0-windows\Primeiro App.pdb
+C:\Users\melyssa.esoliveira\source\repos\Primeiro App\obj\Debug\net8.0-windows\Primeiro_App.Form1.resources
+C:\Users\melyssa.esoliveira\source\repos\Primeiro App\obj\Debug\net8.0-windows\Primeiro_App.Properties.Resources.resources
+C:\Users\melyssa.esoliveira\source\repos\Primeiro App\obj\Debug\net8.0-windows\Primeiro App.csproj.GenerateResource.cache
+C:\Users\melyssa.esoliveira\source\repos\Primeiro App\obj\Debug\net8.0-windows\Primeiro App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\melyssa.esoliveira\source\repos\Primeiro App\obj\Debug\net8.0-windows\Primeiro App.AssemblyInfoInputs.cache
+C:\Users\melyssa.esoliveira\source\repos\Primeiro App\obj\Debug\net8.0-windows\Primeiro App.AssemblyInfo.cs
+C:\Users\melyssa.esoliveira\source\repos\Primeiro App\obj\Debug\net8.0-windows\Primeiro App.csproj.CoreCompileInputs.cache
+C:\Users\melyssa.esoliveira\source\repos\Primeiro App\obj\Debug\net8.0-windows\Primeiro App.dll
+C:\Users\melyssa.esoliveira\source\repos\Primeiro App\obj\Debug\net8.0-windows\refint\Primeiro App.dll
+C:\Users\melyssa.esoliveira\source\repos\Primeiro App\obj\Debug\net8.0-windows\Primeiro App.pdb
+C:\Users\melyssa.esoliveira\source\repos\Primeiro App\obj\Debug\net8.0-windows\Primeiro App.genruntimeconfig.cache
+C:\Users\melyssa.esoliveira\source\repos\Primeiro App\obj\Debug\net8.0-windows\ref\Primeiro App.dll

@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\melyssa.esoliveira\\source\\repos\\aula1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7F0CD262-DDA1-4885-97A1-5491825F7009}|aula1\\aula1.csproj|c:\\users\\melyssa.esoliveira\\source\\repos\\aula1\\aula1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F0CD262-DDA1-4885-97A1-5491825F7009}|aula1\\aula1.csproj|solutionrelative:aula1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F0CD262-DDA1-4885-97A1-5491825F7009}|aula1\\aula1.csproj|c:\\users\\melyssa.esoliveira\\source\\repos\\aula1\\aula1\\altura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F0CD262-DDA1-4885-97A1-5491825F7009}|aula1\\aula1.csproj|solutionrelative:aula1\\altura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F0CD262-DDA1-4885-97A1-5491825F7009}|aula1\\aula1.csproj|c:\\users\\melyssa.esoliveira\\source\\repos\\aula1\\aula1\\soma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F0CD262-DDA1-4885-97A1-5491825F7009}|aula1\\aula1.csproj|solutionrelative:aula1\\soma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Soma.cs",
+              "DocumentMoniker": "C:\\Users\\melyssa.esoliveira\\source\\repos\\aula1\\aula1\\Soma.cs",
+              "RelativeDocumentMoniker": "aula1\\Soma.cs",
+              "ToolTip": "C:\\Users\\melyssa.esoliveira\\source\\repos\\aula1\\aula1\\Soma.cs",
+              "RelativeToolTip": "aula1\\Soma.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T00:32:25.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "altura.cs",
+              "DocumentMoniker": "C:\\Users\\melyssa.esoliveira\\source\\repos\\aula1\\aula1\\altura.cs",
+              "RelativeDocumentMoniker": "aula1\\altura.cs",
+              "ToolTip": "C:\\Users\\melyssa.esoliveira\\source\\repos\\aula1\\aula1\\altura.cs",
+              "RelativeToolTip": "aula1\\altura.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T00:52:57.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\melyssa.esoliveira\\source\\repos\\aula1\\aula1\\Program.cs",
+              "RelativeDocumentMoniker": "aula1\\Program.cs",
+              "ToolTip": "C:\\Users\\melyssa.esoliveira\\source\\repos\\aula1\\aula1\\Program.cs",
+              "RelativeToolTip": "aula1\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T23:54:26.332Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

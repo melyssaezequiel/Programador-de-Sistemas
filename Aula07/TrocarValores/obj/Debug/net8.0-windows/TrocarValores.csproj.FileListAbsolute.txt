@@ -1,0 +1,16 @@
+C:\Users\melyssa.esoliveira\source\repos\Aula07\TrocarValores\bin\Debug\net8.0-windows\TrocarValores.exe
+C:\Users\melyssa.esoliveira\source\repos\Aula07\TrocarValores\bin\Debug\net8.0-windows\TrocarValores.deps.json
+C:\Users\melyssa.esoliveira\source\repos\Aula07\TrocarValores\bin\Debug\net8.0-windows\TrocarValores.runtimeconfig.json
+C:\Users\melyssa.esoliveira\source\repos\Aula07\TrocarValores\bin\Debug\net8.0-windows\TrocarValores.dll
+C:\Users\melyssa.esoliveira\source\repos\Aula07\TrocarValores\bin\Debug\net8.0-windows\TrocarValores.pdb
+C:\Users\melyssa.esoliveira\source\repos\Aula07\TrocarValores\obj\Debug\net8.0-windows\TrocarValores.frmTrocaDeValores.resources
+C:\Users\melyssa.esoliveira\source\repos\Aula07\TrocarValores\obj\Debug\net8.0-windows\TrocarValores.csproj.GenerateResource.cache
+C:\Users\melyssa.esoliveira\source\repos\Aula07\TrocarValores\obj\Debug\net8.0-windows\TrocarValores.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\melyssa.esoliveira\source\repos\Aula07\TrocarValores\obj\Debug\net8.0-windows\TrocarValores.AssemblyInfoInputs.cache
+C:\Users\melyssa.esoliveira\source\repos\Aula07\TrocarValores\obj\Debug\net8.0-windows\TrocarValores.AssemblyInfo.cs
+C:\Users\melyssa.esoliveira\source\repos\Aula07\TrocarValores\obj\Debug\net8.0-windows\TrocarValores.csproj.CoreCompileInputs.cache
+C:\Users\melyssa.esoliveira\source\repos\Aula07\TrocarValores\obj\Debug\net8.0-windows\TrocarValores.dll
+C:\Users\melyssa.esoliveira\source\repos\Aula07\TrocarValores\obj\Debug\net8.0-windows\refint\TrocarValores.dll
+C:\Users\melyssa.esoliveira\source\repos\Aula07\TrocarValores\obj\Debug\net8.0-windows\TrocarValores.pdb
+C:\Users\melyssa.esoliveira\source\repos\Aula07\TrocarValores\obj\Debug\net8.0-windows\TrocarValores.genruntimeconfig.cache
+C:\Users\melyssa.esoliveira\source\repos\Aula07\TrocarValores\obj\Debug\net8.0-windows\ref\TrocarValores.dll

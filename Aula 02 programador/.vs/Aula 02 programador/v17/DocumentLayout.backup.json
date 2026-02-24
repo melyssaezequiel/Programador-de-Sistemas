@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\melyssa.esoliveira\\source\\repos\\Aula 02 programador\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{79322219-6D16-435F-999A-DA7C6799BDB3}|Aula 02 programador\\Aula 02 programador.csproj|c:\\users\\melyssa.esoliveira\\source\\repos\\aula 02 programador\\aula 02 programador\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79322219-6D16-435F-999A-DA7C6799BDB3}|Aula 02 programador\\Aula 02 programador.csproj|solutionrelative:aula 02 programador\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79322219-6D16-435F-999A-DA7C6799BDB3}|Aula 02 programador\\Aula 02 programador.csproj|c:\\users\\melyssa.esoliveira\\source\\repos\\aula 02 programador\\aula 02 programador\\media.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79322219-6D16-435F-999A-DA7C6799BDB3}|Aula 02 programador\\Aula 02 programador.csproj|solutionrelative:aula 02 programador\\media.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79322219-6D16-435F-999A-DA7C6799BDB3}|Aula 02 programador\\Aula 02 programador.csproj|c:\\users\\melyssa.esoliveira\\source\\repos\\aula 02 programador\\aula 02 programador\\temp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79322219-6D16-435F-999A-DA7C6799BDB3}|Aula 02 programador\\Aula 02 programador.csproj|solutionrelative:aula 02 programador\\temp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "temp.cs",
+              "DocumentMoniker": "C:\\Users\\melyssa.esoliveira\\source\\repos\\Aula 02 programador\\Aula 02 programador\\temp.cs",
+              "RelativeDocumentMoniker": "Aula 02 programador\\temp.cs",
+              "ToolTip": "C:\\Users\\melyssa.esoliveira\\source\\repos\\Aula 02 programador\\Aula 02 programador\\temp.cs",
+              "RelativeToolTip": "Aula 02 programador\\temp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T22:33:22.315Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Media.cs",
+              "DocumentMoniker": "C:\\Users\\melyssa.esoliveira\\source\\repos\\Aula 02 programador\\Aula 02 programador\\Media.cs",
+              "RelativeDocumentMoniker": "Aula 02 programador\\Media.cs",
+              "ToolTip": "C:\\Users\\melyssa.esoliveira\\source\\repos\\Aula 02 programador\\Aula 02 programador\\Media.cs",
+              "RelativeToolTip": "Aula 02 programador\\Media.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB0AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T00:11:00.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\melyssa.esoliveira\\source\\repos\\Aula 02 programador\\Aula 02 programador\\Program.cs",
+              "RelativeDocumentMoniker": "Aula 02 programador\\Program.cs",
+              "ToolTip": "C:\\Users\\melyssa.esoliveira\\source\\repos\\Aula 02 programador\\Aula 02 programador\\Program.cs",
+              "RelativeToolTip": "Aula 02 programador\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAC0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T22:20:50.638Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

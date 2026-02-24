@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Click", "Click\Click.csproj", "{31E50B2B-A18A-4F17-9EFC-323255D2C7CF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "matricula de aluno", "matricula de aluno\matricula de aluno.csproj", "{A71C9E04-4B91-43D3-99E5-C711EEC71680}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{31E50B2B-A18A-4F17-9EFC-323255D2C7CF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{31E50B2B-A18A-4F17-9EFC-323255D2C7CF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{31E50B2B-A18A-4F17-9EFC-323255D2C7CF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{31E50B2B-A18A-4F17-9EFC-323255D2C7CF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A71C9E04-4B91-43D3-99E5-C711EEC71680}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A71C9E04-4B91-43D3-99E5-C711EEC71680}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A71C9E04-4B91-43D3-99E5-C711EEC71680}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A71C9E04-4B91-43D3-99E5-C711EEC71680}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {675611F5-BF41-4D74-8C32-19AFD4F62680}
+	EndGlobalSection
+EndGlobal

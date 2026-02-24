@@ -1,0 +1,14 @@
+C:\Users\melyssa.esoliveira\source\repos\aula exercicios\obj\Debug\net8.0\aula exercicios.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\melyssa.esoliveira\source\repos\aula exercicios\obj\Debug\net8.0\aula exercicios.AssemblyInfoInputs.cache
+C:\Users\melyssa.esoliveira\source\repos\aula exercicios\obj\Debug\net8.0\aula exercicios.AssemblyInfo.cs
+C:\Users\melyssa.esoliveira\source\repos\aula exercicios\obj\Debug\net8.0\aula exercicios.csproj.CoreCompileInputs.cache
+C:\Users\melyssa.esoliveira\source\repos\aula exercicios\bin\Debug\net8.0\aula exercicios.exe
+C:\Users\melyssa.esoliveira\source\repos\aula exercicios\bin\Debug\net8.0\aula exercicios.deps.json
+C:\Users\melyssa.esoliveira\source\repos\aula exercicios\bin\Debug\net8.0\aula exercicios.runtimeconfig.json
+C:\Users\melyssa.esoliveira\source\repos\aula exercicios\bin\Debug\net8.0\aula exercicios.dll
+C:\Users\melyssa.esoliveira\source\repos\aula exercicios\bin\Debug\net8.0\aula exercicios.pdb
+C:\Users\melyssa.esoliveira\source\repos\aula exercicios\obj\Debug\net8.0\aula exercicios.dll
+C:\Users\melyssa.esoliveira\source\repos\aula exercicios\obj\Debug\net8.0\refint\aula exercicios.dll
+C:\Users\melyssa.esoliveira\source\repos\aula exercicios\obj\Debug\net8.0\aula exercicios.pdb
+C:\Users\melyssa.esoliveira\source\repos\aula exercicios\obj\Debug\net8.0\aula exercicios.genruntimeconfig.cache
+C:\Users\melyssa.esoliveira\source\repos\aula exercicios\obj\Debug\net8.0\ref\aula exercicios.dll
