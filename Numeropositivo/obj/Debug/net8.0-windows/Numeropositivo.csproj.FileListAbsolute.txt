@@ -1,0 +1,17 @@
+C:\Users\melyssa.esoliveira\source\repos\Numeropositivo\bin\Debug\net8.0-windows\Numeropositivo.exe
+C:\Users\melyssa.esoliveira\source\repos\Numeropositivo\bin\Debug\net8.0-windows\Numeropositivo.deps.json
+C:\Users\melyssa.esoliveira\source\repos\Numeropositivo\bin\Debug\net8.0-windows\Numeropositivo.runtimeconfig.json
+C:\Users\melyssa.esoliveira\source\repos\Numeropositivo\bin\Debug\net8.0-windows\Numeropositivo.dll
+C:\Users\melyssa.esoliveira\source\repos\Numeropositivo\bin\Debug\net8.0-windows\Numeropositivo.pdb
+C:\Users\melyssa.esoliveira\source\repos\Numeropositivo\obj\Debug\net8.0-windows\Numeropositivo.Form1.resources
+C:\Users\melyssa.esoliveira\source\repos\Numeropositivo\obj\Debug\net8.0-windows\Numeropositivo.csproj.GenerateResource.cache
+C:\Users\melyssa.esoliveira\source\repos\Numeropositivo\obj\Debug\net8.0-windows\Numeropositivo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\melyssa.esoliveira\source\repos\Numeropositivo\obj\Debug\net8.0-windows\Numeropositivo.AssemblyInfoInputs.cache
+C:\Users\melyssa.esoliveira\source\repos\Numeropositivo\obj\Debug\net8.0-windows\Numeropositivo.AssemblyInfo.cs
+C:\Users\melyssa.esoliveira\source\repos\Numeropositivo\obj\Debug\net8.0-windows\Numeropositivo.csproj.CoreCompileInputs.cache
+C:\Users\melyssa.esoliveira\source\repos\Numeropositivo\obj\Debug\net8.0-windows\Numeropositivo.sourcelink.json
+C:\Users\melyssa.esoliveira\source\repos\Numeropositivo\obj\Debug\net8.0-windows\Numeropositivo.dll
+C:\Users\melyssa.esoliveira\source\repos\Numeropositivo\obj\Debug\net8.0-windows\refint\Numeropositivo.dll
+C:\Users\melyssa.esoliveira\source\repos\Numeropositivo\obj\Debug\net8.0-windows\Numeropositivo.pdb
+C:\Users\melyssa.esoliveira\source\repos\Numeropositivo\obj\Debug\net8.0-windows\Numeropositivo.genruntimeconfig.cache
+C:\Users\melyssa.esoliveira\source\repos\Numeropositivo\obj\Debug\net8.0-windows\ref\Numeropositivo.dll

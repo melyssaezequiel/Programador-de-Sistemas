@@ -1,0 +1,17 @@
+C:\Users\melyssa.esoliveira\source\repos\Numeros\bin\Debug\net8.0-windows\Numeros.exe
+C:\Users\melyssa.esoliveira\source\repos\Numeros\bin\Debug\net8.0-windows\Numeros.deps.json
+C:\Users\melyssa.esoliveira\source\repos\Numeros\bin\Debug\net8.0-windows\Numeros.runtimeconfig.json
+C:\Users\melyssa.esoliveira\source\repos\Numeros\bin\Debug\net8.0-windows\Numeros.dll
+C:\Users\melyssa.esoliveira\source\repos\Numeros\bin\Debug\net8.0-windows\Numeros.pdb
+C:\Users\melyssa.esoliveira\source\repos\Numeros\obj\Debug\net8.0-windows\Numeros.Form1.resources
+C:\Users\melyssa.esoliveira\source\repos\Numeros\obj\Debug\net8.0-windows\Numeros.csproj.GenerateResource.cache
+C:\Users\melyssa.esoliveira\source\repos\Numeros\obj\Debug\net8.0-windows\Numeros.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\melyssa.esoliveira\source\repos\Numeros\obj\Debug\net8.0-windows\Numeros.AssemblyInfoInputs.cache
+C:\Users\melyssa.esoliveira\source\repos\Numeros\obj\Debug\net8.0-windows\Numeros.AssemblyInfo.cs
+C:\Users\melyssa.esoliveira\source\repos\Numeros\obj\Debug\net8.0-windows\Numeros.csproj.CoreCompileInputs.cache
+C:\Users\melyssa.esoliveira\source\repos\Numeros\obj\Debug\net8.0-windows\Numeros.sourcelink.json
+C:\Users\melyssa.esoliveira\source\repos\Numeros\obj\Debug\net8.0-windows\Numeros.dll
+C:\Users\melyssa.esoliveira\source\repos\Numeros\obj\Debug\net8.0-windows\refint\Numeros.dll
+C:\Users\melyssa.esoliveira\source\repos\Numeros\obj\Debug\net8.0-windows\Numeros.pdb
+C:\Users\melyssa.esoliveira\source\repos\Numeros\obj\Debug\net8.0-windows\Numeros.genruntimeconfig.cache
+C:\Users\melyssa.esoliveira\source\repos\Numeros\obj\Debug\net8.0-windows\ref\Numeros.dll
