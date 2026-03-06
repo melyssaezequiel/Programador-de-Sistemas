@@ -1,0 +1,17 @@
+C:\Users\melyssa.esoliveira\source\repos\Aula 14\Cadastro\bin\Debug\net8.0-windows\Cadastro.exe
+C:\Users\melyssa.esoliveira\source\repos\Aula 14\Cadastro\bin\Debug\net8.0-windows\Cadastro.deps.json
+C:\Users\melyssa.esoliveira\source\repos\Aula 14\Cadastro\bin\Debug\net8.0-windows\Cadastro.runtimeconfig.json
+C:\Users\melyssa.esoliveira\source\repos\Aula 14\Cadastro\bin\Debug\net8.0-windows\Cadastro.dll
+C:\Users\melyssa.esoliveira\source\repos\Aula 14\Cadastro\bin\Debug\net8.0-windows\Cadastro.pdb
+C:\Users\melyssa.esoliveira\source\repos\Aula 14\Cadastro\obj\Debug\net8.0-windows\Cadastro.Form1.resources
+C:\Users\melyssa.esoliveira\source\repos\Aula 14\Cadastro\obj\Debug\net8.0-windows\Cadastro.csproj.GenerateResource.cache
+C:\Users\melyssa.esoliveira\source\repos\Aula 14\Cadastro\obj\Debug\net8.0-windows\Cadastro.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\melyssa.esoliveira\source\repos\Aula 14\Cadastro\obj\Debug\net8.0-windows\Cadastro.AssemblyInfoInputs.cache
+C:\Users\melyssa.esoliveira\source\repos\Aula 14\Cadastro\obj\Debug\net8.0-windows\Cadastro.AssemblyInfo.cs
+C:\Users\melyssa.esoliveira\source\repos\Aula 14\Cadastro\obj\Debug\net8.0-windows\Cadastro.csproj.CoreCompileInputs.cache
+C:\Users\melyssa.esoliveira\source\repos\Aula 14\Cadastro\obj\Debug\net8.0-windows\Cadastro.sourcelink.json
+C:\Users\melyssa.esoliveira\source\repos\Aula 14\Cadastro\obj\Debug\net8.0-windows\Cadastro.dll
+C:\Users\melyssa.esoliveira\source\repos\Aula 14\Cadastro\obj\Debug\net8.0-windows\refint\Cadastro.dll
+C:\Users\melyssa.esoliveira\source\repos\Aula 14\Cadastro\obj\Debug\net8.0-windows\Cadastro.pdb
+C:\Users\melyssa.esoliveira\source\repos\Aula 14\Cadastro\obj\Debug\net8.0-windows\Cadastro.genruntimeconfig.cache
+C:\Users\melyssa.esoliveira\source\repos\Aula 14\Cadastro\obj\Debug\net8.0-windows\ref\Cadastro.dll
