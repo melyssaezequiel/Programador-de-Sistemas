@@ -1,0 +1,31 @@
+C:\Users\melyssa.esoliveira\source\repos\aula06\Cadastro banco\bin\Debug\net8.0-windows\Cadastro banco.exe
+C:\Users\melyssa.esoliveira\source\repos\aula06\Cadastro banco\bin\Debug\net8.0-windows\Cadastro banco.deps.json
+C:\Users\melyssa.esoliveira\source\repos\aula06\Cadastro banco\bin\Debug\net8.0-windows\Cadastro banco.runtimeconfig.json
+C:\Users\melyssa.esoliveira\source\repos\aula06\Cadastro banco\bin\Debug\net8.0-windows\Cadastro banco.dll
+C:\Users\melyssa.esoliveira\source\repos\aula06\Cadastro banco\bin\Debug\net8.0-windows\Cadastro banco.pdb
+C:\Users\melyssa.esoliveira\source\repos\aula06\Cadastro banco\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\melyssa.esoliveira\source\repos\aula06\Cadastro banco\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Users\melyssa.esoliveira\source\repos\aula06\Cadastro banco\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\melyssa.esoliveira\source\repos\aula06\Cadastro banco\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\melyssa.esoliveira\source\repos\aula06\Cadastro banco\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\melyssa.esoliveira\source\repos\aula06\Cadastro banco\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Users\melyssa.esoliveira\source\repos\aula06\Cadastro banco\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\melyssa.esoliveira\source\repos\aula06\Cadastro banco\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\melyssa.esoliveira\source\repos\aula06\Cadastro banco\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\melyssa.esoliveira\source\repos\aula06\Cadastro banco\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\melyssa.esoliveira\source\repos\aula06\Cadastro banco\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\melyssa.esoliveira\source\repos\aula06\Cadastro banco\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\melyssa.esoliveira\source\repos\aula06\Cadastro banco\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\melyssa.esoliveira\source\repos\aula06\Cadastro banco\obj\Debug\net8.0-windows\Cadastro banco.csproj.AssemblyReference.cache
+C:\Users\melyssa.esoliveira\source\repos\aula06\Cadastro banco\obj\Debug\net8.0-windows\Cadastro_banco.Form1.resources
+C:\Users\melyssa.esoliveira\source\repos\aula06\Cadastro banco\obj\Debug\net8.0-windows\Cadastro banco.csproj.GenerateResource.cache
+C:\Users\melyssa.esoliveira\source\repos\aula06\Cadastro banco\obj\Debug\net8.0-windows\Cadastro banco.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\melyssa.esoliveira\source\repos\aula06\Cadastro banco\obj\Debug\net8.0-windows\Cadastro banco.AssemblyInfoInputs.cache
+C:\Users\melyssa.esoliveira\source\repos\aula06\Cadastro banco\obj\Debug\net8.0-windows\Cadastro banco.AssemblyInfo.cs
+C:\Users\melyssa.esoliveira\source\repos\aula06\Cadastro banco\obj\Debug\net8.0-windows\Cadastro banco.csproj.CoreCompileInputs.cache
+C:\Users\melyssa.esoliveira\source\repos\aula06\Cadastro banco\obj\Debug\net8.0-windows\Cadastro.9E87E05E.Up2Date
+C:\Users\melyssa.esoliveira\source\repos\aula06\Cadastro banco\obj\Debug\net8.0-windows\Cadastro banco.dll
+C:\Users\melyssa.esoliveira\source\repos\aula06\Cadastro banco\obj\Debug\net8.0-windows\refint\Cadastro banco.dll
+C:\Users\melyssa.esoliveira\source\repos\aula06\Cadastro banco\obj\Debug\net8.0-windows\Cadastro banco.pdb
+C:\Users\melyssa.esoliveira\source\repos\aula06\Cadastro banco\obj\Debug\net8.0-windows\Cadastro banco.genruntimeconfig.cache
+C:\Users\melyssa.esoliveira\source\repos\aula06\Cadastro banco\obj\Debug\net8.0-windows\ref\Cadastro banco.dll

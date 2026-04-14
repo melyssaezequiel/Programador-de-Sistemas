@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\melyssa.esoliveira\\source\\repos\\aula06\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5E96F67F-0BF5-4962-88DF-D4AFAF79D3B4}|Cadastro banco\\Cadastro banco.csproj|c:\\users\\melyssa.esoliveira\\source\\repos\\aula06\\cadastro banco\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E96F67F-0BF5-4962-88DF-D4AFAF79D3B4}|Cadastro banco\\Cadastro banco.csproj|solutionrelative:cadastro banco\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E96F67F-0BF5-4962-88DF-D4AFAF79D3B4}|Cadastro banco\\Cadastro banco.csproj|C:\\Users\\melyssa.esoliveira\\source\\repos\\aula06\\cadastro banco\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5E96F67F-0BF5-4962-88DF-D4AFAF79D3B4}|Cadastro banco\\Cadastro banco.csproj|solutionrelative:cadastro banco\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\melyssa.esoliveira\\source\\repos\\aula06\\Cadastro banco\\Form1.cs",
+              "RelativeDocumentMoniker": "Cadastro banco\\Form1.cs",
+              "ToolTip": "C:\\Users\\melyssa.esoliveira\\source\\repos\\aula06\\Cadastro banco\\Form1.cs",
+              "RelativeToolTip": "Cadastro banco\\Form1.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwCIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T22:45:28.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\melyssa.esoliveira\\source\\repos\\aula06\\Cadastro banco\\Form1.cs",
+              "RelativeDocumentMoniker": "Cadastro banco\\Form1.cs",
+              "ToolTip": "C:\\Users\\melyssa.esoliveira\\source\\repos\\aula06\\Cadastro banco\\Form1.cs [Projeto]",
+              "RelativeToolTip": "Cadastro banco\\Form1.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T22:37:51.682Z",
+              "EditorCaption": " [Projeto]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
